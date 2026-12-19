@@ -1,1 +1,2 @@
+GitOps Student Project
 Version 
