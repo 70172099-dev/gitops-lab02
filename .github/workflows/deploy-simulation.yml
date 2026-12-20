@@ -1,0 +1,21 @@
+﻿name: Deploy Simulation
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy-sim:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+      - name: Run validation script
+        run: ./validate.sh
+      - name: Simulate deployment
+        run: |
+          echo "Starting simulated deployment..."
+          echo "Deploying commit: $GITHUB_SHA"
+          echo "Repository: $GITHUB_REPOSITORY"
+          echo "Simulated deployment completed successfully!"
