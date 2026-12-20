@@ -2,3 +2,4 @@ GitOps Student Project
 Version 1 
 Login feature implemented 
 Student profile feature 
+Updated via feature branch for Task 18 GitOps PR exercise
