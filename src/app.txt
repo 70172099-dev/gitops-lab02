@@ -1,4 +1,2 @@
-GitOps Student Project
-Version 
-Login feature implemented
-Student profile feature
+GitOps Student Project 
+Version 1 
